@@ -39,7 +39,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir -p project
-          unzip -o "SmsGuard3 (1)(1).zip " -d project
+          unzip -o "SmsGuard3 (1)(1).zip" -d project
 
       - name: Build APK
         run: |
